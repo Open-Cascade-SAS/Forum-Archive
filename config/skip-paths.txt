@@ -1,0 +1,9 @@
+# One glob pattern per line, relative to the extracted site root.
+# Blank lines and lines starting with # are ignored.
+#
+# Examples:
+# recent-topics.json
+# data/forums/*.json
+# topics/some-topic.html
+
+recent-topics.json
