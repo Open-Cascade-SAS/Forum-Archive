@@ -7,4 +7,3 @@
 # topics/some-topic.html
 
 recent-topics.json
-attachments

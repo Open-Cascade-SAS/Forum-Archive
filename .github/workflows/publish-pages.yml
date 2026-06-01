@@ -89,7 +89,9 @@ jobs:
           python3 scripts/prune_pages_payload.py \
             --site-root "${{ steps.extract.outputs.publish_dir }}" \
             --skip-list config/skip-paths.txt \
-            --release-url "$RELEASE_URL"
+            --release-url "$RELEASE_URL" \
+            --image-max-bytes 1500000 \
+            --file-max-bytes 100000
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
