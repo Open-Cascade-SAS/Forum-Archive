@@ -25,6 +25,7 @@ jobs:
     env:
       RELEASE_TAG: V0.0.1
       DEFAULT_ASSET_NAME: occt-forum-pages-site.zip
+      RELEASE_URL: https://github.com/Open-Cascade-SAS/Forum-Archive/releases
 
     steps:
       - name: Checkout repository
@@ -87,7 +88,8 @@ jobs:
           set -euo pipefail
           python3 scripts/prune_pages_payload.py \
             --site-root "${{ steps.extract.outputs.publish_dir }}" \
-            --skip-list config/skip-paths.txt
+            --skip-list config/skip-paths.txt \
+            --release-url "$RELEASE_URL"
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
